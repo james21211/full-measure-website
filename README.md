@@ -4,7 +4,7 @@ Website for Full Measure A Cappella, a Christian a cappella group at the Univers
 
 ## Post a devotional
 
-1. [Start a new devotional](https://github.com/james21211/full-measure-website/new/website-draft/_devotionals?filename=2027-01-01-short-title.md&value=---%0Atitle%3A+%22Title+goes+here%22%0Aauthor%3A+%22Name+goes+here%22%0Adate%3A+2027-01-01%0A---%0A%0AWrite+or+paste+the+devotional+here.+Leave+an+empty+line+between+paragraphs.%0A%0A%2A%2ARead%3A%2A%2A+Psalm+46%0A). You need to be signed in to GitHub.
+1. [Start a new devotional](https://github.com/james21211/full-measure-website/new/main/_devotionals?filename=2027-01-01-short-title.md&value=---%0Atitle%3A+%22Title+goes+here%22%0Aauthor%3A+%22Name+goes+here%22%0Adate%3A+2027-01-01%0A---%0A%0AWrite+or+paste+the+devotional+here.+Leave+an+empty+line+between+paragraphs.%0A%0A%2A%2ARead%3A%2A%2A+Psalm+46%0A). You need to be signed in to GitHub.
 2. At the top, change the file name to the date and a short title, such as `2027-01-22-be-still.md`. Keep the `.md`.
 3. Change the title, author and date, and keep the quotation marks. Then write or paste the text below the second `---`.
 4. Press **Commit changes**, then **Commit changes** again.
