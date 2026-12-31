@@ -1,0 +1,8 @@
+title: Full Measure A Cappella
+# One text file in _devotionals = one devotional on the site
+collections:
+  devotionals:
+    output: false
+future: true
+timezone: America/New_York
+exclude: [README.md]
